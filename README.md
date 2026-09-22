@@ -1,6 +1,6 @@
 # B2B Lab Equipment — Growth & Revenue Simulation Model
 
-Follow-on engagement for the same laboratory equipment distributor as [b2b-lab-analytics](https://github.com/immunieid-code/b2b-lab-analytics), extending the RFM/K-Means baseline into a predictive model: who is likely to buy again, who is likely to cross-buy, and what next year's revenue looks like once those two behaviors are modeled instead of assumed.
+Follow-on engagement for **PT Gagas Envirotek**, building on [the customer analytics project](https://github.com/immunieid-code/b2b-lab-analytics). It extends the RFM/K-Means baseline into a predictive model: who is likely to buy again, who is likely to cross-buy, and what next year's revenue looks like once those two behaviors are modeled instead of assumed.
 
 **Tools:** Python (Pandas, Scikit-Learn, Statsmodels, Prophet)
 
@@ -31,4 +31,4 @@ A five-model layer on top of the existing customer/product feature set:
 
 ## Notes
 
-This is a written case study of the method and results, not a runnable pipeline — the underlying purchase-order ledger and customer identities belong to the client and are not published. Model names and formulas above are the real ones used; company names, exact per-customer figures, and the raw dataset are withheld for confidentiality.
+The cleaned project notebooks are in [`notebooks/revenue.ipynb`](notebooks/revenue.ipynb) and [`notebooks/seasonality.ipynb`](notebooks/seasonality.ipynb). They have no executed outputs. The underlying purchase-order ledger and customer-level outputs are withheld, so the notebooks require private inputs and path changes before they can run. Model names and formulas above reflect the project; forecasts and revenue scenarios are projections, not realized revenue.
