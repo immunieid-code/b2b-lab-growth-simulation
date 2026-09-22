@@ -6,6 +6,10 @@ Follow-on engagement for **PT Gagas Envirotek**, building on [the customer analy
 
 ---
 
+## Project Overview
+
+This was a follow-on 2026 engagement for PT Gagas Envirotek using the same 2020–2025 purchase-order history as the customer-segmentation study. It extended descriptive account tiers into cross-sell, 180-day retention and revenue-planning scenarios. The reported AUC is a holdout model result; the 2026–2027 figures are forecasts, not realized sales.
+
 ## The problem
 
 The distributor's revenue was healthy on paper but structurally fragile: 84.8% of it came from one product type (lab instruments), sold mostly as one-time, high-value transactions rather than repeat business. Leadership could see this in hindsight from a revenue chart, but had no forward-looking answer to three questions: which of the 314 active customers is about to stop buying, which instrument buyers are realistic candidates for consumables or spare parts, and what happens to next year's target if neither is addressed.
